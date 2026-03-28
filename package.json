@@ -1,0 +1,40 @@
+{
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.2",
+    "@babel/preset-react": "^7.28.5",
+    "@tailwindcss/vite": "^4.2.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.27",
+    "babel-jest": "^30.3.0",
+    "jest": "^30.3.0",
+    "jest-environment-jsdom": "^30.3.0",
+    "laravel-vite-plugin": "^2.0.0",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1",
+    "vite": "^7.0.7"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve:stable": "powershell -ExecutionPolicy Bypass -File .\\scripts\\start-stable.ps1",
+    "serve:dev-safe": "powershell -ExecutionPolicy Bypass -File .\\scripts\\start-dev-safe.ps1"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^6.4.0",
+    "@fortawesome/free-solid-svg-icons": "^6.4.0",
+    "axios": "^1.4.0",
+    "chart.js": "^4.5.1",
+    "laravel-echo": "^2.3.1",
+    "lucide-react": "^0.577.0",
+    "pusher-js": "^8.4.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0"
+  },
+  "name": "voting-platform-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Voting Transparency & Analytics Web Platform"
+}
